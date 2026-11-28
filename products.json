@@ -18,6 +18,33 @@
     "max_price": 22990
   },
   {
+    "name": "JIB · PS5 Slim Digital",
+    "type": "jsonld",
+    "url": "https://www.jib.co.th/web/product/readProduct/79397",
+    "out_markers": [
+      "class=\"[^\"]*\\bout_stock\\b"
+    ],
+    "max_price": 18790
+  },
+  {
+    "name": "JIB · PS5 Slim Digital E-Chassis",
+    "type": "jsonld",
+    "url": "https://www.jib.co.th/web/product/readProduct/81740",
+    "out_markers": [
+      "class=\"[^\"]*\\bout_stock\\b"
+    ],
+    "max_price": 18790
+  },
+  {
+    "name": "JIB · PS5 Slim Digital E-Chassis + จอย 2",
+    "type": "jsonld",
+    "url": "https://www.jib.co.th/web/product/readProduct/84229",
+    "out_markers": [
+      "class=\"[^\"]*\\bout_stock\\b"
+    ],
+    "max_price": 20790
+  },
+  {
     "name": "JIB · PS5 Pro",
     "type": "jsonld",
     "url": "https://www.jib.co.th/web/product/readProduct/79404",
@@ -105,6 +132,16 @@
     "query": "PS5 Console"
   },
   {
+    "name": "Sony Store · PS5 Digital (ค้นหา)",
+    "type": "shopify_search",
+    "url": "https://store.sony.co.th",
+    "query": "PS5 Digital",
+    "model_regex": "CFI-2\\d{3}[\\s-]*B|Digital",
+    "exclude_regex": "Pro(?![a-z])|Portal|DualSense|Controller|Cover|Stand|Drive|Pulse|Headset|Game|Disc Drive",
+    "min_price": 14000,
+    "max_price": 18790
+  },
+  {
     "name": "Sony Store · PS5 Pro (ค้นหา)",
     "type": "shopify_search",
     "url": "https://store.sony.co.th",
@@ -124,6 +161,16 @@
     "max_price": 20990,
     "note": "ตอนนี้ร้านยังไม่มีเครื่อง PS5 ขาย — เฝ้าไว้เผื่อนำเข้ามาขาย",
     "exclude_regex": "Digital|Pro(?![a-z])|Portal|Controller|DualSense"
+  },
+  {
+    "name": "dotlife · PS5 Digital",
+    "type": "magento_search",
+    "url": "https://www.dotlife.store/graphql",
+    "query": "PS5 Digital",
+    "model_regex": "(PlayStation\\s*5|PS5).*Digital|CFI-2\\d{3}\\s*B",
+    "exclude_regex": "Pro(?![a-z])|Portal|Controller|DualSense|Drive",
+    "min_price": 12000,
+    "max_price": 18790
   },
   {
     "name": "dotlife · PS5 Pro",
