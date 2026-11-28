@@ -325,7 +325,7 @@ def run_check(dry):
     state = load_state()
     items = state.setdefault("items", {})
     now = datetime.now(BKK)
-    hits = []
+    hits, gone = [], []
 
     for i, p in enumerate(products):
         if i:
@@ -355,6 +355,9 @@ def run_check(dry):
               f"raw={[(o['available'], o['price']) for o in offers]}")
         if good and not st.get("alerted"):
             hits.append((p, good))
+            st["alerted_at"] = now.isoformat(timespec="minutes")
+        elif not good and st.get("alerted"):
+            gone.append((p, st.get("alerted_at")))
         st["alerted"] = bool(good)
 
     if dry:
@@ -382,6 +385,19 @@ def run_check(dry):
         body += f"ตรวจพบเมื่อ {now:%d/%m/%Y %H:%M} น."
         save_state(state)  # save first so a notify error can't cause repeat alerts
         notify(f"🔥 PS5 มีของแล้ว: {names}", body)
+
+    if gone:  # tell the user an earlier alert is over, so a dead link isn't a mystery
+        lines = []
+        for p, since in gone:
+            mins = ""
+            if since:
+                m = int((now - datetime.fromisoformat(since)).total_seconds() // 60)
+                mins = f" (มีของอยู่ประมาณ {max(m, 1)} นาที)" if m < 120 else f" (มีของอยู่ประมาณ {m // 60} ชม.)"
+            lines.append(f"• {p['name']}{mins}")
+        save_state(state)
+        try_notify("❌ หมดแล้ว / ร้านปิดหน้าขาย",
+                   "รายการที่แจ้งเตือนก่อนหน้านี้ ตอนนี้ไม่มีของแล้ว:\n" + "\n".join(lines) +
+                   f"\n\nตรวจพบเมื่อ {now:%H:%M} น. · ระบบเช็คทุก ~2 นาที ถ้าของกลับมาจะแจ้งอีกครั้ง")
 
     # Daily heartbeat commit keeps the repo "active" (GitHub pauses idle schedules after 60 days).
     state["heartbeat"] = now.strftime("%Y-%m-%d")
