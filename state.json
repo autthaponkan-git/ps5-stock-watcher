@@ -59,7 +59,7 @@
       "alerted": false,
       "available": false,
       "error": "HTTP 403",
-      "fails": 1,
+      "fails": 2,
       "price": 30990.0,
       "status": "error"
     },
@@ -67,7 +67,7 @@
       "alerted": false,
       "available": false,
       "error": "HTTP 403",
-      "fails": 1,
+      "fails": 2,
       "price": 30990.0,
       "status": "error"
     },
@@ -75,7 +75,7 @@
       "alerted": false,
       "available": false,
       "error": "HTTP 403",
-      "fails": 1,
+      "fails": 2,
       "price": 20990.0,
       "status": "error"
     },
@@ -83,7 +83,7 @@
       "alerted": false,
       "available": false,
       "error": "HTTP 403",
-      "fails": 1,
+      "fails": 2,
       "price": 22990.0,
       "status": "error"
     },
