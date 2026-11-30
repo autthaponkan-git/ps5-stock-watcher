@@ -114,11 +114,11 @@
       "status": "ok"
     },
     "Sony Store · PS5 Disc (หน้าสินค้า)": {
-      "alerted": false,
-      "available": false,
+      "alerted": true,
+      "available": true,
       "error": null,
       "fails": 0,
-      "price": null,
+      "price": 20990.0,
       "status": "ok"
     },
     "Sony Store · PS5 Pro": {
