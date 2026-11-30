@@ -327,9 +327,12 @@ def run_check(dry):
     now = datetime.now(BKK)
     hits, gone = [], []
 
-    for i, p in enumerate(products):
-        if i:
-            time.sleep(2)  # be polite to the stores
+    last_host = None
+    for p in products:
+        host = urllib.parse.urlparse(p["url"]).netloc
+        if host == last_host:
+            time.sleep(1)  # be polite: pause only between requests to the same store
+        last_host = host
         st = items.setdefault(p["name"], {"available": False, "fails": 0})
         try:
             offers = CHECKERS[p.get("type", "jsonld")](p)
