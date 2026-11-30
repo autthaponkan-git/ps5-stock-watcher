@@ -182,10 +182,10 @@
     "dotlife · PS5 Disc": {
       "alerted": false,
       "available": false,
-      "error": "RemoteDisconnected: Remote end closed connection without response",
-      "fails": 1,
+      "error": null,
+      "fails": 0,
       "price": null,
-      "status": "error"
+      "status": "ok"
     },
     "dotlife · PS5 Pro": {
       "alerted": false,
