@@ -42,10 +42,10 @@
     "HomePro · PS5 Pro": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "TimeoutError: The read operation timed out",
+      "fails": 1,
       "price": 30990.0,
-      "status": "ok"
+      "status": "error"
     },
     "HomePro · PS5 Slim Disc": {
       "alerted": false,
@@ -58,26 +58,26 @@
     "JIB · PS5 Pro": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "TimeoutError: The read operation timed out",
+      "fails": 1,
       "price": 30990.0,
-      "status": "ok"
+      "status": "error"
     },
     "JIB · PS5 Pro 2TB New Model": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "TimeoutError: The read operation timed out",
+      "fails": 1,
       "price": 30990.0,
-      "status": "ok"
+      "status": "error"
     },
     "JIB · PS5 Slim Digital": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "TimeoutError: The read operation timed out",
+      "fails": 1,
       "price": 18790.0,
-      "status": "ok"
+      "status": "error"
     },
     "JIB · PS5 Slim Digital E-Chassis": {
       "alerted": false,
@@ -90,10 +90,10 @@
     "JIB · PS5 Slim Digital E-Chassis + จอย 2": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "TimeoutError: The read operation timed out",
+      "fails": 1,
       "price": 20790.0,
-      "status": "ok"
+      "status": "error"
     },
     "JIB · PS5 Slim Disc": {
       "alerted": false,
@@ -106,10 +106,10 @@
     "JIB · PS5 Slim Disc E-Chassis + จอย 2": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "TimeoutError: The read operation timed out",
+      "fails": 1,
       "price": 22990.0,
-      "status": "ok"
+      "status": "error"
     },
     "Power Buy · PS5 Disc (ค้นหา)": {
       "available": false,
