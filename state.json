@@ -57,10 +57,10 @@
     "JIB · PS5 Pro": {
       "alerted": false,
       "available": false,
-      "error": "TimeoutError: The read operation timed out",
-      "fails": 2,
+      "error": null,
+      "fails": 0,
       "price": 30990.0,
-      "status": "error"
+      "status": "ok"
     },
     "JIB · PS5 Pro 2TB New Model": {
       "alerted": false,
@@ -125,10 +125,10 @@
     "Sony Store · PS5 Digital (ค้นหา)": {
       "alerted": false,
       "available": false,
-      "error": "TimeoutError: The read operation timed out",
-      "fails": 1,
+      "error": null,
+      "fails": 0,
       "price": null,
-      "status": "error"
+      "status": "ok"
     },
     "Sony Store · PS5 Disc": {
       "alerted": false,
