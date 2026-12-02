@@ -56,58 +56,58 @@
     "JIB · PS5 Pro": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "HTTP 403",
+      "fails": 1,
       "price": 30990.0,
-      "status": "ok"
+      "status": "error"
     },
     "JIB · PS5 Pro 2TB New Model": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "HTTP 403",
+      "fails": 1,
       "price": 30990.0,
-      "status": "ok"
+      "status": "error"
     },
     "JIB · PS5 Slim Digital": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "HTTP 403",
+      "fails": 1,
       "price": 18790.0,
-      "status": "ok"
+      "status": "error"
     },
     "JIB · PS5 Slim Digital E-Chassis": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "HTTP 403",
+      "fails": 1,
       "price": 18790.0,
-      "status": "ok"
+      "status": "error"
     },
     "JIB · PS5 Slim Digital E-Chassis + จอย 2": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "HTTP 403",
+      "fails": 1,
       "price": 20790.0,
-      "status": "ok"
+      "status": "error"
     },
     "JIB · PS5 Slim Disc": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "HTTP 403",
+      "fails": 1,
       "price": 20990.0,
-      "status": "ok"
+      "status": "error"
     },
     "JIB · PS5 Slim Disc E-Chassis + จอย 2": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "HTTP 403",
+      "fails": 1,
       "price": 22990.0,
-      "status": "ok"
+      "status": "error"
     },
     "Power Buy · PS5 Disc (ค้นหา)": {
       "available": false,
@@ -124,10 +124,10 @@
     "Sony Store · PS5 Digital (ค้นหา)": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "HTTP 429",
+      "fails": 1,
       "price": null,
-      "status": "ok"
+      "status": "error"
     },
     "Sony Store · PS5 Disc": {
       "alerted": false,
@@ -140,18 +140,18 @@
     "Sony Store · PS5 Disc (ค้นหา)": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "HTTP 429",
+      "fails": 1,
       "price": null,
-      "status": "ok"
+      "status": "error"
     },
     "Sony Store · PS5 Disc (หน้าสินค้า)": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "HTTP 429",
+      "fails": 1,
       "price": null,
-      "status": "ok"
+      "status": "error"
     },
     "Sony Store · PS5 Pro": {
       "alerted": false,
@@ -164,10 +164,10 @@
     "Sony Store · PS5 Pro (ค้นหา)": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "HTTP 429",
+      "fails": 1,
       "price": null,
-      "status": "ok"
+      "status": "error"
     },
     "dotlife · PS5 Digital": {
       "alerted": false,
