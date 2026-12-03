@@ -142,10 +142,10 @@
     "Sony Store · PS5 Disc (ค้นหา)": {
       "alerted": false,
       "available": false,
-      "error": "TimeoutError: The read operation timed out",
-      "fails": 1,
+      "error": null,
+      "fails": 0,
       "price": null,
-      "status": "error"
+      "status": "ok"
     },
     "Sony Store · PS5 Disc (หน้าสินค้า)": {
       "alerted": false,
