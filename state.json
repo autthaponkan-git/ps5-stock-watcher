@@ -164,10 +164,10 @@
     "Sony Store · PS5 Pro (ค้นหา)": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "HTTP 503",
+      "fails": 1,
       "price": null,
-      "status": "ok"
+      "status": "error"
     },
     "dotlife · PS5 Digital": {
       "alerted": false,
