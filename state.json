@@ -50,10 +50,10 @@
     "HomePro · PS5 Slim Disc": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "HTTP 500",
+      "fails": 1,
       "price": 20990.0,
-      "status": "ok"
+      "status": "error"
     },
     "JIB · PS5 Pro": {
       "alerted": false,
