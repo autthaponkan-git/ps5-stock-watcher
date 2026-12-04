@@ -40,10 +40,10 @@
     "HomePro · PS5 Pro": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "TimeoutError: The read operation timed out",
+      "fails": 1,
       "price": 30990.0,
-      "status": "ok"
+      "status": "error"
     },
     "HomePro · PS5 Slim Disc": {
       "alerted": false,
