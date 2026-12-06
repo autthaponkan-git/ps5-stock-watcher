@@ -56,10 +56,10 @@
     "JIB · PS5 Pro": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "HTTP 500",
+      "fails": 1,
       "price": 30990.0,
-      "status": "ok"
+      "status": "error"
     },
     "JIB · PS5 Pro 2TB New Model": {
       "alerted": false,
