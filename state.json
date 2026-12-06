@@ -82,10 +82,10 @@
     "JIB · PS5 Slim Digital E-Chassis": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "HTTP 500",
+      "fails": 1,
       "price": 18790.0,
-      "status": "ok"
+      "status": "error"
     },
     "JIB · PS5 Slim Digital E-Chassis + จอย 2": {
       "alerted": false,
