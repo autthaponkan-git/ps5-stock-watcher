@@ -41,7 +41,7 @@
       "alerted": false,
       "available": false,
       "error": "TimeoutError: The read operation timed out",
-      "fails": 1,
+      "fails": 2,
       "price": 30990.0,
       "status": "error"
     },
