@@ -58,7 +58,7 @@
       "alerted": false,
       "available": false,
       "error": "HTTP 403",
-      "fails": 2,
+      "fails": 3,
       "price": 30990.0,
       "status": "error"
     },
@@ -66,7 +66,7 @@
       "alerted": false,
       "available": false,
       "error": "HTTP 403",
-      "fails": 2,
+      "fails": 3,
       "price": 30990.0,
       "status": "error"
     },
@@ -74,7 +74,7 @@
       "alerted": false,
       "available": false,
       "error": "HTTP 403",
-      "fails": 2,
+      "fails": 3,
       "price": 18790.0,
       "status": "error"
     },
@@ -82,7 +82,7 @@
       "alerted": false,
       "available": false,
       "error": "HTTP 403",
-      "fails": 2,
+      "fails": 3,
       "price": 18790.0,
       "status": "error"
     },
@@ -90,7 +90,7 @@
       "alerted": false,
       "available": false,
       "error": "HTTP 403",
-      "fails": 2,
+      "fails": 3,
       "price": 20790.0,
       "status": "error"
     },
@@ -98,7 +98,7 @@
       "alerted": false,
       "available": false,
       "error": "HTTP 403",
-      "fails": 2,
+      "fails": 3,
       "price": 20990.0,
       "status": "error"
     },
@@ -106,7 +106,7 @@
       "alerted": false,
       "available": false,
       "error": "HTTP 403",
-      "fails": 2,
+      "fails": 3,
       "price": 22990.0,
       "status": "error"
     },
