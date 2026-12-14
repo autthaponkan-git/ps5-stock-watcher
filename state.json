@@ -124,10 +124,10 @@
     "Sony Store · PS5 Digital (ค้นหา)": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "HTTP 429",
+      "fails": 1,
       "price": null,
-      "status": "ok"
+      "status": "error"
     },
     "Sony Store · PS5 Disc": {
       "alerted": false,
@@ -140,18 +140,18 @@
     "Sony Store · PS5 Disc (ค้นหา)": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "HTTP 429",
+      "fails": 1,
       "price": null,
-      "status": "ok"
+      "status": "error"
     },
     "Sony Store · PS5 Disc (หน้าสินค้า)": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "HTTP 429",
+      "fails": 1,
       "price": null,
-      "status": "ok"
+      "status": "error"
     },
     "Sony Store · PS5 Pro": {
       "alerted": false,
@@ -164,10 +164,10 @@
     "Sony Store · PS5 Pro (ค้นหา)": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "HTTP 429",
+      "fails": 1,
       "price": null,
-      "status": "ok"
+      "status": "error"
     },
     "dotlife · PS5 Digital": {
       "alerted": false,
