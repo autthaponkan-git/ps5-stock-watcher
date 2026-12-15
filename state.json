@@ -123,12 +123,12 @@
       "status": "error"
     },
     "Sony Store · PS5 Digital (ค้นหา)": {
-      "alerted": true,
+      "alerted": false,
       "alerted_at": "2026-12-15T17:26+07:00",
-      "available": true,
+      "available": false,
       "error": null,
       "fails": 0,
-      "price": 18790.0,
+      "price": null,
       "status": "ok"
     },
     "Sony Store · PS5 Disc": {
