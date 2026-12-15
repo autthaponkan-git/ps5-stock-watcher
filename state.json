@@ -139,18 +139,18 @@
       "status": "ok"
     },
     "Sony Store · PS5 Disc (ค้นหา)": {
-      "alerted": true,
+      "alerted": false,
       "alerted_at": "2026-12-15T10:28+07:00",
-      "available": true,
+      "available": false,
       "error": null,
       "fails": 0,
       "price": 20990.0,
       "status": "ok"
     },
     "Sony Store · PS5 Disc (หน้าสินค้า)": {
-      "alerted": true,
+      "alerted": false,
       "alerted_at": "2026-12-15T10:27+07:00",
-      "available": true,
+      "available": false,
       "error": null,
       "fails": 0,
       "price": 20990.0,
