@@ -151,10 +151,10 @@
       "alerted": false,
       "alerted_at": "2026-12-15T11:05+07:00",
       "available": false,
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in vio",
-      "fails": 1,
+      "error": null,
+      "fails": 0,
       "price": null,
-      "status": "error"
+      "status": "ok"
     },
     "Sony Store · PS5 Pro": {
       "alerted": false,
