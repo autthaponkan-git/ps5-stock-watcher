@@ -87,9 +87,9 @@
       "status": "ok"
     },
     "JIB · PS5 Slim Digital E-Chassis + จอย 2": {
-      "alerted": true,
+      "alerted": false,
       "alerted_at": "2026-12-19T14:37+07:00",
-      "available": true,
+      "available": false,
       "error": null,
       "fails": 0,
       "price": 20790.0,
