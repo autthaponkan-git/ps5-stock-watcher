@@ -1,10 +1,11 @@
 {
   "autotest_remaining": 0,
   "autotest_total": 4,
-  "health_last": "2026-12-20 12:00",
+  "health_last": "2026-12-20 18:00",
   "health_sent": [
     "2026-12-20 07:00",
-    "2026-12-20 12:00"
+    "2026-12-20 12:00",
+    "2026-12-20 18:00"
   ],
   "heartbeat": "2026-12-20",
   "items": {
@@ -58,7 +59,7 @@
       "alerted": false,
       "available": false,
       "error": "HTTP 403",
-      "fails": 1,
+      "fails": 2,
       "price": 30990.0,
       "status": "error"
     },
@@ -66,7 +67,7 @@
       "alerted": false,
       "available": false,
       "error": "HTTP 403",
-      "fails": 1,
+      "fails": 2,
       "price": 30990.0,
       "status": "error"
     },
@@ -74,7 +75,7 @@
       "alerted": false,
       "available": false,
       "error": "HTTP 403",
-      "fails": 1,
+      "fails": 2,
       "price": 18790.0,
       "status": "error"
     },
@@ -82,7 +83,7 @@
       "alerted": false,
       "available": false,
       "error": "HTTP 403",
-      "fails": 1,
+      "fails": 2,
       "price": 18790.0,
       "status": "error"
     },
@@ -91,7 +92,7 @@
       "alerted_at": "2026-12-19T14:37+07:00",
       "available": false,
       "error": "HTTP 403",
-      "fails": 1,
+      "fails": 2,
       "price": 20790.0,
       "status": "error"
     },
@@ -99,7 +100,7 @@
       "alerted": false,
       "available": false,
       "error": "HTTP 403",
-      "fails": 1,
+      "fails": 2,
       "price": 20990.0,
       "status": "error"
     },
@@ -108,7 +109,7 @@
       "alerted_at": "2026-12-19T14:37+07:00",
       "available": false,
       "error": "HTTP 403",
-      "fails": 1,
+      "fails": 2,
       "price": 22990.0,
       "status": "error"
     },
