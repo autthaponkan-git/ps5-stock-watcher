@@ -49,18 +49,18 @@
     "HomePro · PS5 Slim Disc": {
       "alerted": false,
       "available": false,
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in vio",
-      "fails": 1,
+      "error": null,
+      "fails": 0,
       "price": 20990.0,
-      "status": "error"
+      "status": "ok"
     },
     "JIB · PS5 Pro": {
       "alerted": false,
       "available": false,
-      "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in vio",
-      "fails": 1,
+      "error": null,
+      "fails": 0,
       "price": 30990.0,
-      "status": "error"
+      "status": "ok"
     },
     "JIB · PS5 Pro 2TB New Model": {
       "alerted": false,
