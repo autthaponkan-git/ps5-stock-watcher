@@ -41,7 +41,7 @@
       "alerted": false,
       "available": false,
       "error": "ValueError: ไม่พบข้อมูลสต็อก (JSON-LD) ในหน้าเว็บ",
-      "fails": 2,
+      "fails": 3,
       "price": 30990.0,
       "status": "error"
     },
