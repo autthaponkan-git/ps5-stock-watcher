@@ -41,15 +41,15 @@
       "alerted": false,
       "available": false,
       "error": "HTTP 503",
-      "fails": 1,
+      "fails": 2,
       "price": 30990.0,
       "status": "error"
     },
     "HomePro · PS5 Slim Disc": {
       "alerted": false,
       "available": false,
-      "error": "TimeoutError: The read operation timed out",
-      "fails": 1,
+      "error": "HTTP 503",
+      "fails": 2,
       "price": 20990.0,
       "status": "error"
     },
@@ -150,12 +150,12 @@
       "status": "ok"
     },
     "Sony Store · PS5 Disc (หน้าสินค้า)": {
-      "alerted": false,
-      "alerted_at": "2026-12-24T11:54+07:00",
-      "available": false,
+      "alerted": true,
+      "alerted_at": "2026-12-25T11:09+07:00",
+      "available": true,
       "error": null,
       "fails": 0,
-      "price": null,
+      "price": 20990.0,
       "status": "ok"
     },
     "Sony Store · PS5 Pro": {
