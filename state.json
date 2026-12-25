@@ -41,7 +41,7 @@
       "alerted": false,
       "available": false,
       "error": "HTTP 500",
-      "fails": 7,
+      "fails": 8,
       "price": 30990.0,
       "status": "error"
     },
@@ -49,7 +49,7 @@
       "alerted": false,
       "available": false,
       "error": "HTTP 500",
-      "fails": 7,
+      "fails": 8,
       "price": 20990.0,
       "status": "error"
     },
