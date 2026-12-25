@@ -40,8 +40,8 @@
     "HomePro · PS5 Pro": {
       "alerted": false,
       "available": false,
-      "error": "HTTP 503",
-      "fails": 3,
+      "error": "HTTP 500",
+      "fails": 4,
       "price": 30990.0,
       "status": "error"
     },
@@ -49,7 +49,7 @@
       "alerted": false,
       "available": false,
       "error": "HTTP 500",
-      "fails": 3,
+      "fails": 4,
       "price": 20990.0,
       "status": "error"
     },
