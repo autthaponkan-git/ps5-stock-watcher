@@ -49,10 +49,10 @@
     "HomePro · PS5 Slim Disc": {
       "alerted": false,
       "available": false,
-      "error": "ValueError: ไม่พบข้อมูลสต็อก (JSON-LD) ในหน้าเว็บ",
-      "fails": 3,
+      "error": null,
+      "fails": 0,
       "price": 20990.0,
-      "status": "error"
+      "status": "ok"
     },
     "JIB · PS5 Pro": {
       "alerted": false,
