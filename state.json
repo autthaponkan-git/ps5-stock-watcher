@@ -98,10 +98,10 @@
     "JIB · PS5 Slim Disc": {
       "alerted": false,
       "available": false,
-      "error": null,
-      "fails": 0,
+      "error": "TimeoutError: The read operation timed out",
+      "fails": 1,
       "price": 20990.0,
-      "status": "ok"
+      "status": "error"
     },
     "JIB · PS5 Slim Disc E-Chassis + จอย 2": {
       "alerted": false,
