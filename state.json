@@ -195,10 +195,10 @@
     "dotlife · PS5 Pro": {
       "alerted": false,
       "available": false,
-      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
-      "fails": 1,
+      "error": null,
+      "fails": 0,
       "price": null,
-      "status": "error"
+      "status": "ok"
     }
   }
 }
