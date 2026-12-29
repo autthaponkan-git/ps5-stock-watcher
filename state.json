@@ -91,10 +91,10 @@
       "alerted": false,
       "alerted_at": "2026-12-19T14:37+07:00",
       "available": false,
-      "error": "HTTP 522",
-      "fails": 2,
+      "error": null,
+      "fails": 0,
       "price": 20790.0,
-      "status": "error"
+      "status": "ok"
     },
     "JIB · PS5 Slim Disc": {
       "alerted": false,
@@ -108,10 +108,10 @@
       "alerted": false,
       "alerted_at": "2026-12-19T14:37+07:00",
       "available": false,
-      "error": "HTTP 522",
-      "fails": 2,
+      "error": null,
+      "fails": 0,
       "price": 22990.0,
-      "status": "error"
+      "status": "ok"
     },
     "Power Buy · PS5 Disc (ค้นหา)": {
       "available": false,
